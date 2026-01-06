@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /admin-dashboard/
+
+# Crawl-delay in seconds
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://kamathscullinaryhub.com/sitemap.xml
+Sitemap: https://kamathscullinaryhub.com/sitemap-menu.xml
